@@ -13,7 +13,7 @@ As a result of the fourteen-week semester, I have learned a plethora of informat
 In conclusion, we have learned a lot in this Intro. To CIS class, but there is still more to learn in the future.
 # Future Work
 In the future, I can talk about my learnings next semester, or my learning a whole as I continue my academic career throughout Missouri Valley. 
-# Referances
+# References
 **Vermaat, Misty, et al. Discovering Computers 2017: Tools, Apps, Devices, and the Impact of Technology. Cengage Learning, 2017. **
 
 
